@@ -1,0 +1,1 @@
+-- Q: How many total customers are in the W3Schools customers table?
